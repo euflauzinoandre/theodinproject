@@ -1,0 +1,28 @@
+/* #### PSEUDO-SELECTORS #### */
+
+/* #### PSEUDO-CLASS */
+/* ## Dynamic and user action pseudo-classes */
+
+/* This rule will apply to all links */
+a {
+	text-decoration: underline;
+}
+
+/* This will apply to unvisited links */
+a:link {
+	color: blue;
+}
+
+/* And you guessed it, this applies to all links the user has clicked on */
+a:hover {
+	color: orangered;
+}
+
+/* ## Structural pseudo-classes */
+.myList:nth-child(5) {/* Select the 5th element with class myList */}
+.myList:nth-child(3n) {/* Select every 3rd element with class myList */}
+.myList:nth-child(3n + 3) {/* Select every 3rd element with class myList, beggining with the 3rd */}
+.myList:nth-child(even) {/* Select every even element with class myList */}
+
+
+/* #### PSEUDO-ELEMENTS */
